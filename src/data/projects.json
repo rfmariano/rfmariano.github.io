@@ -16,7 +16,7 @@
       },
       "category": "android",
       "tech": ["Kotlin", "Jetpack Compose", "Room", "SQLCipher"],
-      "repo": "https://github.com/Biri0/denaro",
+      "repo": "https://github.com/rfmariano/denaro",
       "live": "",
       "play": "https://play.google.com/store/apps/details?id=it.rfmariano.denaro",
       "fdroid": "https://f-droid.org/it/packages/it.rfmariano.denaro/"
@@ -57,7 +57,7 @@
       },
       "category": "android",
       "tech": ["Jetpack Compose", "Kotlin", "Android"],
-      "repo": "https://github.com/Biri0/NStates",
+      "repo": "https://github.com/rfmariano/NStates",
       "live": "",
       "fdroid": ""
     },
@@ -77,7 +77,7 @@
       },
       "category": "web",
       "tech": ["React", "TypeScript", "Vite", "Figlet.js", "Bun", "Tailwind CSS"],
-      "repo": "https://github.com/Biri0/figlet-browser",
+      "repo": "https://github.com/rfmariano/figlet-browser",
       "live": "https://ascii.rfmariano.it",
       "fdroid": ""
     }

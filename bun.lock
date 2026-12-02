@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "biri0-github-io",
+      "name": "rfmariano-github-io",
       "dependencies": {
         "@astrojs/check": "0.9.8",
         "@tailwindcss/vite": "^4.1.13",
